@@ -40,6 +40,7 @@ On Kali Linux, open a terminal and run:
 Verify that both programs are installed:
 
 *python3 --version*
+
 *nmap --version*
 
 Step 2: Download NetSentry
