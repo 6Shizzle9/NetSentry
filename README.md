@@ -34,6 +34,7 @@ Step 1: Install Python and Nmap
 On Kali Linux, open a terminal and run:
 
 *sudo apt update*
+
 *sudo apt install python3 nmap -y*
 
 Verify that both programs are installed:
@@ -51,7 +52,9 @@ Navigate into the project directory:
 
 Step 3: Verify the Project Files
 Check that the Python script is present:
+
 *ls*
+
 You should see:
 netsentry.py
 README.md
@@ -71,11 +74,15 @@ To configure this:
 6. Start both virtual machines.
 Find the Ubuntu IP Address
 Open a terminal in Ubuntu and run:
+
 *hostname -I*
+
 Identify the IP address assigned to the host-only network.
 
 You can also use:
+
 *ip addr*
+
 For example, the original testing environment used:
 - Kali Linux: 192.168.56.105
 - Ubuntu Linux: 192.168.56.104
@@ -84,11 +91,14 @@ Your IP addresses may be different depending on your VirtualBox configuration.
 ## Running NetSentry
 Step 1: Open the Project Directory
 On Kali Linux, open a terminal and navigate to the NetSentry directory:
+
 *cd ~/NetSentry*
+
 If you cloned the repository into a different location, navigate to that directory instead.
 
 Step 2: Start the Application
 Run the following command:
+
 *python3 netsentry.py*
 
 The NetSentry banner will appear, and the application will prompt you to enter a target IP address.
