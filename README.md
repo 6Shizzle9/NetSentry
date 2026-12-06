@@ -49,6 +49,7 @@ python3 netsentry.py
 ```
 
 Enter the target IP address when prompted.
+<img width="1527" height="785" alt="image" src="https://github.com/user-attachments/assets/e2707a63-d80b-4fac-a580-967b0c30e2df" />
 
 NetSentry will perform an Nmap service detection scan, display the results, and save a timestamped report in the `reports` directory.
 
