@@ -125,9 +125,9 @@ NetSentry will validate the IP address and begin an Nmap service detection scan 
 The scan has a maximum timeout of 300 seconds.
 
 
-Step 4: Review the Results
+'Step 4': Review the Results
 
-NetSentry will perform an Nmap service detection scan, display the results, and save a timestamped report in the `reports` directory.
+NetSentry will perform an Nmap service detection scan, display the results, and save a timestamped report in the reports directory.
 <img width="1012" height="1067" alt="image" src="https://github.com/user-attachments/assets/93bfff22-a64a-4d8c-9e3e-2604d7f3abc6" />
 
 ## Service Classification Rules
