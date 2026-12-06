@@ -30,7 +30,7 @@ Before running NetSentry, make sure you have:
 NetSentry uses Python's built-in libraries, so no additional Python packages need to be installed.
 
 ## Installation
-###Step 1: 
+### Step 1: 
 Install Python and Nmap
 On Kali Linux, open a terminal and run:
 
@@ -45,7 +45,7 @@ Verify that both programs are installed:
 *nmap --version*
 
 
-###Step 2: 
+### Step 2: 
 Download NetSentry
 Clone the GitHub repository:
 git clone https://github.com/6Shizzle9/NetSentry.git
@@ -54,7 +54,7 @@ Navigate into the project directory:
 
 *cd NetSentry*
 
-###Step 3: 
+### Step 3: 
 Verify the Project Files
 Check that the Python script is present with the command:
 
@@ -97,7 +97,7 @@ For example, the original testing environment used:
 Your IP addresses may be different depending on your VirtualBox configuration.
 
 ## Running NetSentry
-###Step 1: 
+### Step 1: 
 Open the Project Directory
 On Kali Linux, open a terminal and navigate to the NetSentry directory:
 
@@ -105,7 +105,7 @@ On Kali Linux, open a terminal and navigate to the NetSentry directory:
 
 If you cloned the repository into a different location, navigate to that directory instead.
 
-###Step 2: 
+### Step 2: 
 Start the Application
 Run the following command:
 
@@ -113,7 +113,7 @@ Run the following command:
 
 The NetSentry banner will appear, and the application will prompt you to enter a target IP address.
 
-###Step 3: 
+### Step 3: 
 Enter the target IP address when prompted.
 <img width="1527" height="785" alt="image" src="https://github.com/user-attachments/assets/e2707a63-d80b-4fac-a580-967b0c30e2df" />
 
@@ -124,7 +124,7 @@ NetSentry will validate the IP address and begin an Nmap service detection scan 
 The scan has a maximum timeout of 300 seconds.
 
 
-###Step 4: Review the Results
+### Step 4: Review the Results
 
 NetSentry will perform an Nmap service detection scan, display the results, and save a timestamped report in the reports directory.
 <img width="1012" height="1067" alt="image" src="https://github.com/user-attachments/assets/93bfff22-a64a-4d8c-9e3e-2604d7f3abc6" />
