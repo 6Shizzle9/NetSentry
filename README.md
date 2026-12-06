@@ -50,6 +50,7 @@ git clone https://github.com/YOUR-USERNAME/NetSentry.git
 Replace YOUR-USERNAME with the GitHub account that owns the repository.
 
 Navigate into the project directory:
+
 *cd NetSentry*
 
 Step 3: Verify the Project Files
