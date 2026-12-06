@@ -20,7 +20,7 @@ NetSentry is a Python-based network security assessment tool that uses Nmap to i
 - Kali Linux
 - Oracle VirtualBox
 
-4. Requirements
+## Requirements
 Before running NetSentry, make sure you have:
 - Python 3.10 or newer
 - Nmap installed
@@ -28,7 +28,8 @@ Before running NetSentry, make sure you have:
 - A target system with network connectivity
 - Permission to scan the target system
 NetSentry uses Python's built-in libraries, so no additional Python packages need to be installed.
-5. Installation
+
+## Installation
 Step 1: Install Python and Nmap
 On Kali Linux, open a terminal and run:
 sudo apt update
@@ -49,7 +50,8 @@ ls
 You should see:
 netsentry.py
 README.md
-6. Virtual Machine Network Setup
+
+## Virtual Machine Network Setup
 For the original testing environment, NetSentry was run using two virtual machines in Oracle VirtualBox.
 - Kali Linux: Scanning machine running NetSentry.
 - Ubuntu Linux: Target machine being scanned.
@@ -73,7 +75,8 @@ For example, the original testing environment used:
 - Kali Linux: 192.168.56.105
 - Ubuntu Linux: 192.168.56.104
 Your IP addresses may be different depending on your VirtualBox configuration.
-7. Running NetSentry
+
+## Running NetSentry
 Step 1: Open the Project Directory
 On Kali Linux, open a terminal and navigate to the NetSentry directory:
 cd ~/NetSentry
