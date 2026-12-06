@@ -142,9 +142,9 @@ To view generated reports, run:
 
 To open a report:
 
-Replace REPORT_FILENAME.txt with the actual report filename.
-
 *cat reports/REPORT_FILENAME.txt*
+
+Replace REPORT_FILENAME.txt with the actual report filename.
 
 ## Service Classification Rules
 During testing against the Ubuntu virtual machine, NetSentry identified the following services:
