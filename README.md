@@ -48,8 +48,7 @@ Verify that both programs are installed:
 Step 2: 
 Download NetSentry
 Clone the GitHub repository:
-git clone https://github.com/YOUR-USERNAME/NetSentry.git
-Replace YOUR-USERNAME with the GitHub account that owns the repository.
+git clone https://github.com/6Shizzle9/NetSentry.git
 
 Navigate into the project directory:
 
