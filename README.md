@@ -37,6 +37,7 @@ sudo apt install python3 nmap -y
 Verify that both programs are installed:
 python3 --version
 nmap --version
+
 Step 2: Download NetSentry
 Clone the GitHub repository:
 git clone https://github.com/YOUR-USERNAME/NetSentry.git
@@ -44,6 +45,7 @@ Replace YOUR-USERNAME with the GitHub account that owns the repository.
 
 Navigate into the project directory:
 cd NetSentry
+
 Step 3: Verify the Project Files
 Check that the Python script is present:
 ls
@@ -81,14 +83,13 @@ Step 1: Open the Project Directory
 On Kali Linux, open a terminal and navigate to the NetSentry directory:
 cd ~/NetSentry
 If you cloned the repository into a different location, navigate to that directory instead.
+
 Step 2: Start the Application
 Run the following command:
 python3 netsentry.py
 The NetSentry banner will appear, and the application will prompt you to enter a target IP address.
-Step 3: Enter the Target IP
-When prompted:
-Enter target IP address:
-Enter the IP address of your Ubuntu virtual machine.
+
+Step 3: Enter the Target IP When prompted: Enter target IP address: Enter the IP address of your Ubuntu virtual machine.
 
 Example:
 192.168.56.104
