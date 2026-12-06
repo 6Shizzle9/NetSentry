@@ -20,34 +20,79 @@ NetSentry is a Python-based network security assessment tool that uses Nmap to i
 - Kali Linux
 - Oracle VirtualBox
 
-## Requirements
+4. Requirements
+Before running NetSentry, make sure you have:
 - Python 3.10 or newer
-- Nmap installed on the system
+- Nmap installed
+- Kali Linux or another Linux environment capable of running Nmap
 - A target system with network connectivity
 - Permission to scan the target system
+NetSentry uses Python's built-in libraries, so no additional Python packages need to be installed.
+5. Installation
+Step 1: Install Python and Nmap
+On Kali Linux, open a terminal and run:
+sudo apt update
+sudo apt install python3 nmap -y
+Verify that both programs are installed:
+python3 --version
+nmap --version
+Step 2: Download NetSentry
+Clone the GitHub repository:
+git clone https://github.com/YOUR-USERNAME/NetSentry.git
+Replace YOUR-USERNAME with the GitHub account that owns the repository.
 
-## Installation
-
-1. Install Python 3 and Nmap.
-2. Clone the repository:
-
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
-
-3. Navigate into the project folder:
-
-```bash
+Navigate into the project directory:
 cd NetSentry
-```
+Step 3: Verify the Project Files
+Check that the Python script is present:
+ls
+You should see:
+netsentry.py
+README.md
+6. Virtual Machine Network Setup
+For the original testing environment, NetSentry was run using two virtual machines in Oracle VirtualBox.
+- Kali Linux: Scanning machine running NetSentry.
+- Ubuntu Linux: Target machine being scanned.
+Both virtual machines should be connected to the same VirtualBox Host-Only Network.
 
-## Usage
+To configure this:
+1. Open Oracle VirtualBox.
+2. Open the settings for your Kali Linux virtual machine.
+3. Navigate to Network.
+4. Enable a network adapter and select Host-Only Adapter.
+5. Select the same host-only network for the Ubuntu virtual machine.
+6. Start both virtual machines.
+Find the Ubuntu IP Address
+Open a terminal in Ubuntu and run:
+hostname -I
+Identify the IP address assigned to the host-only network.
 
-Run the application:
-
-```bash
+You can also use:
+ip addr
+For example, the original testing environment used:
+- Kali Linux: 192.168.56.105
+- Ubuntu Linux: 192.168.56.104
+Your IP addresses may be different depending on your VirtualBox configuration.
+7. Running NetSentry
+Step 1: Open the Project Directory
+On Kali Linux, open a terminal and navigate to the NetSentry directory:
+cd ~/NetSentry
+If you cloned the repository into a different location, navigate to that directory instead.
+Step 2: Start the Application
+Run the following command:
 python3 netsentry.py
-```
+The NetSentry banner will appear, and the application will prompt you to enter a target IP address.
+Step 3: Enter the Target IP
+When prompted:
+Enter target IP address:
+Enter the IP address of your Ubuntu virtual machine.
+
+Example:
+192.168.56.104
+NetSentry will validate the IP address and begin an Nmap service detection scan using the -sV option.
+
+The scan has a maximum timeout of 300 seconds.
+Step 4: Review the Results
 
 Enter the target IP address when prompted.
 <img width="1527" height="785" alt="image" src="https://github.com/user-attachments/assets/e2707a63-d80b-4fac-a580-967b0c30e2df" />
