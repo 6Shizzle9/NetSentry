@@ -91,7 +91,7 @@ You can also use:
 For example, the original testing environment used:
 - Kali Linux: 192.168.56.105
 - Ubuntu Linux: 192.168.56.104
-- 
+  
 Your IP addresses may be different depending on your VirtualBox configuration.
 
 ## Running NetSentry
