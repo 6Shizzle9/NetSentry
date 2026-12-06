@@ -56,6 +56,7 @@ NetSentry will perform an Nmap service detection scan, display the results, and 
 <img width="1012" height="1067" alt="image" src="https://github.com/user-attachments/assets/93bfff22-a64a-4d8c-9e3e-2604d7f3abc6" />
 
 ## Service Classification Rules
+During testing against the Ubuntu virtual machine, NetSentry identified the following services:
 
 | Port | Service | Classification |
 |---|---|---|
