@@ -123,6 +123,8 @@ Example:
 NetSentry will validate the IP address and begin an Nmap service detection scan using the -sV option.
 
 The scan has a maximum timeout of 300 seconds.
+
+
 Step 4: Review the Results
 
 NetSentry will perform an Nmap service detection scan, display the results, and save a timestamped report in the `reports` directory.
