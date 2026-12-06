@@ -59,7 +59,9 @@ Check that the Python script is present with the command:
 *ls*
 
 You should see:
+
 netsentry.py
+
 README.md
 
 ## Virtual Machine Network Setup
