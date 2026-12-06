@@ -43,6 +43,7 @@ Verify that both programs are installed:
 
 *nmap --version*
 
+
 Step 2: Download NetSentry
 Clone the GitHub repository:
 git clone https://github.com/YOUR-USERNAME/NetSentry.git
@@ -52,7 +53,7 @@ Navigate into the project directory:
 *cd NetSentry*
 
 Step 3: Verify the Project Files
-Check that the Python script is present:
+Check that the Python script is present with the command:
 
 *ls*
 
