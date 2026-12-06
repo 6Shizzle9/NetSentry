@@ -130,6 +130,22 @@ Step 4: Review the Results
 NetSentry will perform an Nmap service detection scan, display the results, and save a timestamped report in the reports directory.
 <img width="1012" height="1067" alt="image" src="https://github.com/user-attachments/assets/93bfff22-a64a-4d8c-9e3e-2604d7f3abc6" />
 
+## Generated Reports
+After a scan completes, NetSentry automatically creates a reports directory if one does not already exist.
+
+A timestamped text report is saved for each scan.
+<img width="760" height="185" alt="image" src="https://github.com/user-attachments/assets/482c70a2-2937-4119-800b-50591b1f16f7" />
+
+To view generated reports, run:
+
+*ls reports*
+
+To open a report:
+
+Replace REPORT_FILENAME.txt with the actual report filename.
+
+*cat reports/REPORT_FILENAME.txt*
+
 ## Service Classification Rules
 During testing against the Ubuntu virtual machine, NetSentry identified the following services:
 
