@@ -3,7 +3,7 @@ Network Security Assessment and Penetration Testing Tool
 
 ## Overview
 NetSentry is a Python-based network security assessment tool that uses Nmap to identify open ports and running services on a target system. It processes scan results, assigns predefined security classifications, and generates timestamped reports.
-
+ 
 ## Features
 - IP address validation
 - Nmap network scanning
